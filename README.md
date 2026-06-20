@@ -1,0 +1,2 @@
+# AiNews
+AI news
